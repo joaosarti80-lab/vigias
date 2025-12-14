@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Ponto de Vigilantes",
+  "description": "Um aplicativo para gerenciar o controle de ponto, horas extras e informações de vigilantes municipais, com uma área administrativa para cadastro e edição.",
+  "requestFramePermissions": []
+}
